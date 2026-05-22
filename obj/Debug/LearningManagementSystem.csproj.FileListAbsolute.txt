@@ -1,0 +1,10 @@
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\bin\Debug\LearningManagementSystem.exe.config
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\bin\Debug\LearningManagementSystem.exe
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\bin\Debug\LearningManagementSystem.pdb
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\bin\Debug\System.Data.SqlClient.dll
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\bin\Debug\System.Data.SqlClient.xml
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\obj\Debug\LearningManagementSystem.csproj.AssemblyReference.cache
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\obj\Debug\LearningManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\obj\Debug\Learning.D5FF23B7.Up2Date
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\obj\Debug\LearningManagementSystem.exe
+C:\Users\786 TRADERS\Desktop\LearningManagementSystem\LearningManagementSystem\obj\Debug\LearningManagementSystem.pdb
