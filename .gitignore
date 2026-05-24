@@ -1,0 +1,11 @@
+## Ignore Visual Studio temporary files, build results, etc.
+
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+.vs/
+*.csproj.user
+*.sln.docstates
